@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "ForTheClipCPlus",
+			"Path": "..\\Source\\ForTheClipCPlus.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "ForTheClipCPlusEditor",
+			"Path": "..\\Source\\ForTheClipCPlusEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

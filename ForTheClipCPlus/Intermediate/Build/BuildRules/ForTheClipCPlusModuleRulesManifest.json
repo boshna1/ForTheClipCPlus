@@ -1,0 +1,10 @@
+{
+	"SourceFiles": [
+		"C:\\Users\\joshu\\Documents\\Unreal Projects\\ForTheClipCPlus\\ForTheClipCPlus\\Source\\ForTheClipCPlus\\ForTheClipCPlus.Build.cs",
+		"C:\\Users\\joshu\\Documents\\Unreal Projects\\ForTheClipCPlus\\ForTheClipCPlus\\Plugins\\VisualStudioTools\\Source\\VisualStudioBlueprintDebuggerHelper\\VisualStudioBlueprintDebuggerHelper.Build.cs",
+		"C:\\Users\\joshu\\Documents\\Unreal Projects\\ForTheClipCPlus\\ForTheClipCPlus\\Plugins\\VisualStudioTools\\Source\\VisualStudioTools\\VisualStudioTools.Build.cs",
+		"C:\\Users\\joshu\\Documents\\Unreal Projects\\ForTheClipCPlus\\ForTheClipCPlus\\Source\\ForTheClipCPlus.Target.cs",
+		"C:\\Users\\joshu\\Documents\\Unreal Projects\\ForTheClipCPlus\\ForTheClipCPlus\\Source\\ForTheClipCPlusEditor.Target.cs"
+	],
+	"EngineVersion": "5.6.1"
+}

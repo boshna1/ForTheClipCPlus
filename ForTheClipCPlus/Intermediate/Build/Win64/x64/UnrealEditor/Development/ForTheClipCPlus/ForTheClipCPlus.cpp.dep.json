@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\joshu\\documents\\unreal projects\\fortheclipcplus\\fortheclipcplus\\source\\fortheclipcplus\\fortheclipcplus.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\joshu\\documents\\unreal projects\\fortheclipcplus\\fortheclipcplus\\intermediate\\build\\win64\\x64\\fortheclipcpluseditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\joshu\\documents\\unreal projects\\fortheclipcplus\\fortheclipcplus\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\fortheclipcplus\\definitions.fortheclipcplus.h",
+            "c:\\users\\joshu\\documents\\unreal projects\\fortheclipcplus\\fortheclipcplus\\source\\fortheclipcplus\\fortheclipcplus.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

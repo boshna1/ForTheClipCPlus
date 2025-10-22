@@ -1,0 +1,13 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-ForTheClipCPlus.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Users/joshu/Documents/Unreal Projects/ForTheClipCPlus/ForTheClipCPlus/Intermediate/Build/Win64/x64/ForTheClipCPlusEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.obj"
+"C:/Users/joshu/Documents/Unreal Projects/ForTheClipCPlus/ForTheClipCPlus/Intermediate/Build/Win64/x64/UnrealEditor/Development/ForTheClipCPlus/ForTheClipCPlus.cpp.obj"
+"C:/Users/joshu/Documents/Unreal Projects/ForTheClipCPlus/ForTheClipCPlus/Intermediate/Build/Win64/x64/UnrealEditor/Development/ForTheClipCPlus/PerModuleInline.gen.cpp.obj"
+"C:/Users/joshu/Documents/Unreal Projects/ForTheClipCPlus/ForTheClipCPlus/Intermediate/Build/Win64/x64/UnrealEditor/Development/ForTheClipCPlus/Default.rc2.res"
+/OUT:"C:/Users/joshu/Documents/Unreal Projects/ForTheClipCPlus/ForTheClipCPlus/Intermediate/Build/Win64/x64/UnrealEditor/Development/ForTheClipCPlus/UnrealEditor-ForTheClipCPlus.lib"
